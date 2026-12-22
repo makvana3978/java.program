@@ -1,20 +1,20 @@
 
 import java.util.Scanner;
 
-class Main {
+class simple {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter Principal: ");
-        double p = sc.nextDouble();
+        int p = sc.nextInt();
 
         System.out.print("Enter Rate: ");
-        double r = sc.nextDouble();
+        int r = sc.nextInt();
 
         System.out.print("Enter Time: ");
-        double t = sc.nextDouble();
+        int t = sc.nextInt();
 
-        double si = (p * r * t) / 100;
+        int si = (p * r * t) / 100;
 
         System.out.println("Simple Interest = " + si);
     }
